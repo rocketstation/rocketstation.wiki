@@ -1,0 +1,110 @@
+- add
+- and
+- arr
+- atoms
+- behavior
+- bold
+- bug
+- build
+- camel
+- change
+- check
+- child
+- children
+- config
+- content
+- context, ctx
+- create
+- critical
+- curr
+- dark
+- data
+- delete
+- deliver
+- descr
+- design
+- develop
+- development, dev
+- documentation, doc
+- domain, prefix, before
+- element, el, e
+- error, err, e
+- event, ev, e
+- extra, x
+- feature
+- filter
+- fix
+- get
+- given
+- global
+- group
+- gt
+- gte
+- handle
+- id
+- improve
+- index, i
+- init
+- is active
+- issue
+- item
+- items
+- kebab
+- key, k
+- kind
+- language, lng
+- large, l
+- library, lib
+- light
+- local
+- location
+- lt
+- lte
+- major
+- medium, m
+- minor
+- modifier, suffix, after
+- modify
+- molecules
+- move
+- name
+- next
+- not
+- obj
+- on
+- or
+- organisms
+- paginate
+- parent
+- parse
+- pascal
+- presentation
+- prev
+- production, prod
+- refactor
+- remove
+- request, req
+- respond, res
+- role
+- search
+- self
+- set
+- show
+- small, s
+- snake lower
+- snake upper
+- sort
+- sources, src
+- state
+- structure
+- task
+- temporary, tmp
+- then
+- timestamp
+- title
+- transition
+- update
+- val, v
+- validate
+- when
+- wrapper
