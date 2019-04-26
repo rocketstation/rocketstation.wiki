@@ -1,6 +1,6 @@
 - add
 - and
-- arr
+- array, arr
 - atoms
 - behavior
 - bold
@@ -16,12 +16,12 @@
 - context, ctx
 - create
 - critical
-- curr
+- current, curr
 - dark
 - data
 - delete
 - deliver
-- descr
+- description, descr
 - design
 - develop
 - development, dev
@@ -38,8 +38,8 @@
 - given
 - global
 - group
-- gt
-- gte
+- greater than, gt
+- greater than or equal, gte
 - handle
 - id
 - improve
@@ -58,8 +58,8 @@
 - light
 - local
 - location
-- lt
-- lte
+- less than, lt
+- less than or equal, lte
 - major
 - medium, m
 - minor
@@ -70,7 +70,7 @@
 - name
 - next
 - not
-- obj
+- object, obj
 - on
 - or
 - organisms
@@ -79,7 +79,7 @@
 - parse
 - pascal
 - presentation
-- prev
+- previous, prev
 - production, prod
 - refactor
 - remove
